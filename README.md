@@ -267,14 +267,6 @@ CI runs all three plus a release build on Linux and macOS. The screens
 in this README are real output, captured with
 [freeze](https://github.com/charmbracelet/freeze).
 
-## Governance
-
-Agent-mediated contributions are welcome and reviewable.
-[GOVERNANCE.md](GOVERNANCE.md) explains the rules; [agm.json](agm.json)
-encodes them; the `AGM` check enforces them on every pull request. The
-short version: state what you verified, declare what you did not, and a
-human takes responsibility for every risky change.
-
 ## Releases
 
 Tags matching `v*` build binaries for Linux and macOS (x86_64 and

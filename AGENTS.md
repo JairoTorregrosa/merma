@@ -57,23 +57,13 @@ project safely. If you are a human, read [README.md](README.md).
 
 ## Task: contribute a change
 
-1. Read [agm.json](agm.json). Compute the risk zone: for each changed
-   file, take the highest-severity zone whose pattern matches it; the
-   change's zone is the highest across all files.
-2. Prepare the evidence package in the pull-request body with the
-   sections agm.json requires for that zone. Start from
-   `.github/PULL_REQUEST_TEMPLATE.md`.
-3. State every external assumption (transcript schema, rollout schema,
-   `rate_limits` variants, settings keys, endpoint shapes, prices) and
-   how you verified it against real data. Declare what you could not
-   verify. An unverified assumption stated as fact is a governance
-   failure, not a shortcut.
-4. For high and critical zones: STOP before you submit. Show the human
-   the diff and the package. Ask the human to check the confirmation
-   box. Do not check it yourself.
-5. Never claim maintainer approval. The `AGM` check passing is not
-   approval; the maintainer's review is.
-6. Disclose your tool and model in the PR body. Keep the
+1. State every external assumption (transcript schema, rollout schema,
+   `rate_limits` variants, settings keys, endpoint shapes, prices) in the
+   pull-request body and how you verified it against real data. Declare
+   what you could not verify. Never state an unverified assumption as
+   fact.
+2. Get an independent review before merge.
+3. Disclose your tool and model in the PR body. Keep the
    `Co-Authored-By` trailer on commits.
 
 ## Task: modify the code
